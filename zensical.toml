@@ -19,7 +19,7 @@ requirements-docs.txt
 """
 nav = [
   { "Awesome Región de Murcia" = "index.md" },
-  { "Apoya este proyecto" = "support.md" },
+  { "Herramientas y descuentos" = "tools.md" },
 ]
 
 [project.validation]
