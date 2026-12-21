@@ -15,7 +15,6 @@
 
 - [Administración y Gobierno Regional](#administración-y-gobierno-regional)
 - [Cultura y Patrimonio](#cultura-y-patrimonio)
-- [Datos Abiertos y Estadísticas](#datos-abiertos-y-estadísticas)
 - [Deportes](#deportes)
 - [Medio Ambiente y Mar Menor](#medio-ambiente-y-mar-menor)
 - [Playas y Costa](#playas-y-costa)
@@ -45,9 +44,6 @@
 ## Cultura y Patrimonio
 
 - [Molino Lo Negrete](https://github.com/aconesac/molino-lo-negrete) [![Stars](https://img.shields.io/github/stars/aconesac/molino-lo-negrete?style=flat-square&label=%E2%AD%90)](https://github.com/aconesac/molino-lo-negrete/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/aconesac/molino-lo-negrete?style=flat-square)](https://github.com/aconesac/molino-lo-negrete/commits/main) [![Language](https://img.shields.io/github/languages/top/aconesac/molino-lo-negrete?style=flat-square)](https://github.com/aconesac/molino-lo-negrete) [![License](https://img.shields.io/github/license/aconesac/molino-lo-negrete?style=flat-square)](https://github.com/aconesac/molino-lo-negrete/blob/main/LICENSE) [![Cartagena](https://img.shields.io/badge/Cartagena-AD1519?style=flat-square)](https://www.cartagena.es/) - Sitio web para la restauración y difusión del Molino de Viento Lo Negrete de Cartagena.
-
-## Datos Abiertos y Estadísticas
-
 
 ## Deportes
 
